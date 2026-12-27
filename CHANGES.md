@@ -1,5 +1,9 @@
 # Changes
 
+## 1.0.69
+- Downloads that come marked as low priority are no longer put in the slow lane of the Wi-Fi
+- The Internet page says how much was marked
+
 ## 1.0.68
 - A speed limit no longer slows another device that has the same name
 - After changing the modem the router asks for a new address by itself

@@ -1,14 +1,11 @@
 {
- "version": "1.0.68",
- "firmware": "1.0.66",
- "file": "halo-1.0.68.apk",
- "sum": "b264224fa4fd120c0fa94e30521a37db8b5c5d176ca67f2ec48f3b89e869247a",
+ "version": "1.0.69",
+ "firmware": "1.0.69",
+ "file": "halo-1.0.69.apk",
+ "sum": "1ffda30bdfe2ef3777992aec841c535df2da43001f996cc1391d5104e7c3b837",
  "size": 4007989,
  "notes": [
-  "A speed limit no longer slows another device that has the same name",
-  "After changing the modem the router asks for a new address by itself",
-  "The front light and Home notice a used-up bundle and a broken name service, and show a cable sooner",
-  "Blocks and limits reach both connections of a joined device",
-  "Halo says saved only once the page shows the new settings"
+  "Downloads that come marked as low priority are no longer put in the slow lane of the Wi-Fi",
+  "The Internet page says how much was marked"
  ]
 }
