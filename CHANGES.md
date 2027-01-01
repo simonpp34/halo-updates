@@ -1,5 +1,9 @@
 # Changes
 
+## 1.0.70
+- Calls are no longer cut up on a device with a speed limit, and go before downloads on the Wi-Fi
+- New under Internet: Calls and games, which keeps calls smooth while others download or upload
+
 ## 1.0.69
 - Downloads that come marked as low priority are no longer put in the slow lane of the Wi-Fi
 - The Internet page says how much was marked
